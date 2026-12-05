@@ -24,7 +24,7 @@ clap = { version = "4.5.61", features = [
     "std",
 ], default-features = false }
 log = "0.4.34"
-logforth = { version = "0.30.1", features = ["starter-log"] }
+logforth = { version = "0.31.0", features = ["starter-log"] }
 tokio = { version = "1.53.3", features = [
     "fs",
     "signal",
